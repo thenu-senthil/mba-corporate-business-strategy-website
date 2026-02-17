@@ -1,0 +1,13 @@
+{
+  "name": "mba-blog",
+  "version": "1.0.0",
+  "description": "MBA Strategy Guide Blog",
+  "scripts": {
+    "build": "node build.js",
+    "clean": "rimraf dist"
+  },
+  "devDependencies": {
+    "clean-css-cli": "^5.6.3",
+    "rimraf": "^5.0.5"
+  }
+}
